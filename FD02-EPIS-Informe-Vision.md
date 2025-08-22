@@ -11,17 +11,19 @@
 
 ` `**Proyecto *{Nombre de Proyecto}***
 
-Curso: *{CALIDAD Y PRUEBAS DE SOFTWARE}*
+Curso: *CALIDAD Y PRUEBAS DE SOFTWARE*
 
 
-Docente: *{MAG. PATRICK CUADROS QUIROGA}*
+Docente: *MAG. PATRICK CUADROS QUIROGA*
 
 
 Integrantes:
 	
-***{VICTOR WILLIAMS CRUZ MAMANI	(2022073903)}***
-***{JOAN CRISTIAN MEDINA QUISPE	(código universitario)}***
-***{DIEGO FERNANDO CASTILLO MAMANI (código universitario)}***
+***VICTOR WILLIAMS CRUZ MAMANI	(2022073903)***
+
+***JOAN CRISTIAN MEDINA QUISPE	(código universitario)***
+
+***DIEGO FERNANDO CASTILLO MAMANI (código universitario)***
 
 
 
