@@ -11,7 +11,7 @@
 **Escuela Profesional de Ingeniería de Sistemas**
 
 
-` `**Proyecto *{Nombre de Proyecto}***
+` `**Proyecto *{Voluntariado UPT}***
 
 Curso: *CALIDAD Y PRUEBAS DE SOFTWARE*
 
@@ -23,9 +23,9 @@ Integrantes:
 	
 ***VICTOR WILLIAMS CRUZ MAMANI	(2022073903)***
 
-***JOAN CRISTIAN MEDINA QUISPE	(código universitario)***
+***JOAN CRISTIAN MEDINA QUISPE	(2022073903)***
 
-***DIEGO FERNANDO CASTILLO MAMANI (código universitario)***
+***DIEGO FERNANDO CASTILLO MAMANI (2022073895)***
 
 
 
